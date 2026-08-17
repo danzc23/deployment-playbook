@@ -94,4 +94,4 @@ statement about what happens when it is wrong.
 ## Implementation
 
 A working, dependency-free reference implementation of exactly this:
-**[safe-send](https://github.com/PLACEHOLDER-USER/safe-send)**.
+**[safe-send](https://github.com/danzc23/safe-send)**.
